@@ -19,7 +19,7 @@ Sign up on the [Square Cloud signup page](https://squarecloud.app/en/signup) wit
 
 Hosting on Square Cloud requires an active plan, and the upload in step 4 asks for one, so choose it now.
 
-PocketBase runs in **256 MB of RAM**: the **[Hobby plan](https://squarecloud.app/en/pricing)** runs it, with room left for other apps. Your data lives in SQLite files inside the app, so you don't need a separate database. Compare every plan and its price on the [pricing page](https://squarecloud.app/en/pricing).
+PocketBase runs in **512 MB of RAM**, the minimum for a website on Square Cloud: the **[Hobby plan](https://squarecloud.app/en/pricing)** runs it, with room left for other apps. Your data lives in SQLite files inside the app, so you don't need a separate database. Compare every plan and its price on the [pricing page](https://squarecloud.app/en/pricing).
 
 ### 3️⃣ Download the project
 
