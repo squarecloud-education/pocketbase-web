@@ -61,7 +61,6 @@ Your data is in the `pb_data` folder of the app, which is never part of `project
 
 - **PocketBase 0.40.6** (`pocketbase`), the official Linux amd64 binary, and its license (`LICENSE.md`).
 - `main.go`, a small launcher that the Square Cloud Go runtime runs: it creates the admin account and starts PocketBase on port 80.
-- `.squarecloud/.env`, the admin account variables.
 - `squarecloud.app`, the Square Cloud configuration file.
 
 The `pocketbase` binary is not stored in this repository: it ships inside the release `project.zip`. To build the project yourself, download `pocketbase_0.40.6_linux_amd64.zip` from the [PocketBase 0.40.6 release](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6) and put the `pocketbase` file next to `main.go`.
