@@ -1,0 +1,6 @@
+# Prebuilt binary, shipped only in the release zip
+pocketbase
+pocketbase.exe
+
+# Database and uploaded files
+pb_data/
